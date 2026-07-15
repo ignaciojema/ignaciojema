@@ -32,6 +32,7 @@ I'm currently an intern working on system monitoring. This helps me complement m
 - Git
 - Docker
 - Zabbix
+- Wazuh
 - Kubernetes
 
 ## Contact Information
