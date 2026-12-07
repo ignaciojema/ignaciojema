@@ -35,7 +35,3 @@ I'm currently an intern working on system monitoring. This helps me complement m
 - Zabbix
 - Wazuh
 - Kubernetes
-
-## Contact Information
-
-- LinkedIn: placeholder
