@@ -16,6 +16,7 @@ I'm currently an intern working on system monitoring. This helps me complement m
 - cyphers — practical exploration of classic cryptography.
 - ED_ColasMultiples — data structures.
 - disease-graph-model — mathematical model and simulation of an infectious disease.
+- shell-maze — small game for a game jam.
 
 ## Languages and Tools
 
